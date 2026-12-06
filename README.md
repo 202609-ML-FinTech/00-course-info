@@ -91,7 +91,7 @@ Each homework is due **7 days after it is assigned, at 23:59** (14 days when a h
 | 6 | 11/09 | [HW-1109](homework/HW-1109.md) | Ch4 Q13(e–j), Q14, Q15 | 11/16 |
 | 7 | 11/16 | [HW-1116](homework/HW-1116.md) | Ch5 Q8, Q9; Ch6 Q8, Q9(a–d) | 11/23 |
 | 8 | 11/23 | [HW-1123](homework/HW-1123.md) | Ch7 Q6; Ch8 Q4 | 11/30 |
-| 9 | 12/07 | [HW-1207](homework/HW-1207.md) | Ch8 Q8 | 12/14 |
+| 9 | 12/07 | [HW-1207](homework/HW-1207.md) | Ch8 Q8 (a)–(e), no BART | 12/14 |
 | 10 | 12/14 | [HW-1214](homework/HW-1214.md) | Ch10 Q1, Q6 | 12/21 |
 
 ### Case study (11%, 1% each)
