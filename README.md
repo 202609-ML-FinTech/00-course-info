@@ -142,7 +142,7 @@ Prof. Teng will be at a conference at the European Central Bank, Frankfurt, Germ
 
 ### Exam (50%)
 
-- Mon **12/21**, in class, 80 minutes.
+- Mon **12/21**, in class, all three sessions.
 - 24 multiple-choice questions, five options each, two to four correct. Choose all correct options; each option is scored, so a partly right answer earns partial credit.
 - Covers Ch2–8 and Ch12; Ch10 conceptual only.
 - One A4 formula sheet allowed.
