@@ -143,5 +143,5 @@ Prof. Teng will be at a conference at the European Central Bank, Frankfurt, Germ
 ### Exam (50%)
 
 - Mon **12/21**, in class, all three sessions.
-- Covers Ch2–8 and Ch12; Ch10 conceptual only.
-- One A4 formula sheet allowed.
+- Covers every topic in class.
+- Allowed: one A4 formula sheet and a calculator.
