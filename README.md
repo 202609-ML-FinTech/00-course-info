@@ -21,7 +21,9 @@ Public course materials for the course.
 | `python-cheatsheets/` | Python, NumPy and pandas cheat sheets |
 | `journal-ranking/` | NSTC 財務領域 journal tiers and related ranking references |
 
-Latest slides: **[11/23 — Ch07 Moving Beyond Linearity](slides/20261123-ml-ch07-moving-beyond-linearity.pdf)** and **[11/23 — Ch08 Tree-Based Methods](slides/20261123-ml-ch08-tree-based-methods.pdf)**.
+Latest slides: **[12/14 — Ch10 Deep Learning](slides/20261214-ml-ch10-deep-learning.pdf)**.
+
+Today's case study: **[case-study-1214](in-class-exercise/case-study-1214.ipynb)**.
 
 
 ## Textbook
