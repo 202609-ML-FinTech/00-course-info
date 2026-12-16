@@ -16,14 +16,14 @@ Public course materials for the course.
 | Folder | Holds |
 |---|---|
 | `slides/` | Lecture slides, `yyyymmdd` prefixed |
-| `in-class-exercise/` | Case-study notebooks and their data |
+| `in-class-exercise-and-case-study/` | Case-study notebooks, their data, and all case studies with keys in one PDF |
 | `homework/` | Homework assignments, `HW-mmdd.md` |
 | `python-cheatsheets/` | Python, NumPy and pandas cheat sheets |
 | `journal-ranking/` | NSTC 財務領域 journal tiers and related ranking references |
 
 Latest slides: **[12/14 — Ch10 Deep Learning](slides/20261214-ml-ch10-deep-learning.pdf)**.
 
-Today's case study: **[case-study-1214](in-class-exercise/case-study-1214.ipynb)**.
+**For the exam: [all case studies and their keys, one PDF](in-class-exercise-and-case-study/20261216-case-studies-and-keys.pdf)** (10 case studies, 60 pages).
 
 
 ## Textbook
@@ -100,18 +100,20 @@ Each homework is due **7 days after it is assigned, at 23:59** (14 days when a h
 
 Case studies (previously called in-class exercises) are due **by 12:10 on the lecture day**. Each pair hands in one paper sheet. Hand it in and you get full credit for that case study: the point is to think in class. There are 10.
 
+**[All case studies and their keys, one PDF](in-class-exercise-and-case-study/20261216-case-studies-and-keys.pdf)**. Each title below opens its notebook.
+
 | # | Date | Case study |
 |---|---|---|
-| 1 | 09/14 | Python & EDA on the credit-default data |
-| 2 | 09/21 | How diversified is your client, really? |
-| 3 | 10/05 | Is this portfolio really two bets? |
-| 4 | 10/12 | Is the manager's alpha real? |
-| 5 | 10/19 | Approve this card? |
-| 6 | 11/02 | Two categories, then three |
-| 7 | 11/09 | Logistic or LDA? |
-| 8 | 11/16 | Is the backtest honest? Which of 40 factors do we keep? |
-| 9 | 12/07 | A tree, a forest or boosting? |
-| 10 | 12/14 | Does the network earn its complexity? |
+| 1 | 09/14 | [Python & EDA on the credit-default data](in-class-exercise-and-case-study/IC-0914.ipynb) |
+| 2 | 09/21 | [How diversified is your client, really?](in-class-exercise-and-case-study/IC-0921.ipynb) |
+| 3 | 10/05 | [Is this portfolio really two bets?](in-class-exercise-and-case-study/IC-1005.ipynb) |
+| 4 | 10/12 | [Is the manager's alpha real?](in-class-exercise-and-case-study/IC-1012.ipynb) |
+| 5 | 10/19 | [Approve this card?](in-class-exercise-and-case-study/IC-1019.ipynb) |
+| 6 | 11/02 | [Two categories, then three](in-class-exercise-and-case-study/IC-1102.ipynb) |
+| 7 | 11/09 | [Logistic or LDA?](in-class-exercise-and-case-study/case-study-1109.ipynb) |
+| 8 | 11/16 | [Is the backtest honest? Which of 40 factors do we keep?](in-class-exercise-and-case-study/case-study-1116.ipynb) |
+| 9 | 12/07 | [A tree, a forest or boosting?](in-class-exercise-and-case-study/case-study-1207.ipynb) |
+| 10 | 12/14 | [Does the network earn its complexity?](in-class-exercise-and-case-study/case-study-1214.ipynb) |
 
 No case study on 09/28, 10/26 and 11/30 (no class), on 11/23 (no time), or on 12/21 (exam).
 
